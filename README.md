@@ -20,6 +20,7 @@ C'est un projet du cours de programmation React Native
 ## Membres du groupe
 
 - Hadja Ousmane Diallo (ousmane2300784)
+- Ibrahima Thiam 
 
 ## Lancer l'application
 
